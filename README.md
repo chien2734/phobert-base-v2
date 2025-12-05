@@ -1,4 +1,4 @@
-<h1?> Trợ Lý Phân Loại Cảm Xúc Tiếng Việt (Vietnamese Sentiment Assistant) 🤖 </h1>
+<h1> Trợ Lý Phân Loại Cảm Xúc Tiếng Việt (Vietnamese Sentiment Assistant) 🤖 </h1>
 Đồ án môn học: **Seminar Chuyên đề** Sinh viên thực hiện: **Bùi Đức Chiến** - MSSV: **3122410039**
 
 ## 1. Giới thiệu 📝
@@ -19,11 +19,11 @@ Hệ thống có khả năng nhận diện 3 trạng thái cảm xúc chính:
 
 * Xử lý ngôn ngữ tự nhiên (NLP):
 
- * Tự động chuẩn hóa văn bản.
+  * Tự động chuẩn hóa văn bản.
 
- * Tách từ tiếng Việt (Word Segmentation) sử dụng thư viện underthesea.
+  * Tách từ tiếng Việt (Word Segmentation) sử dụng thư viện underthesea.
 
- * Xử lý tốt các câu viết tắt, không dấu, teencode cơ bản.
+  * Xử lý tốt các câu viết tắt, không dấu, teencode cơ bản.
 
 * Kiểm soát lỗi: Cảnh báo khi người dùng nhập câu quá ngắn hoặc rỗng.
 
@@ -98,13 +98,13 @@ Trình duyệt sẽ tự động mở địa chỉ `http://localhost:8501`.
 ## 7. Xử lý lỗi thường gặp (Troubleshooting) 🔧
 * Lỗi OS Error 1455 (Page file too small):
 
- * Nguyên nhân: Máy thiếu RAM khi load model nặng.
+  * Nguyên nhân: Máy thiếu RAM khi load model nặng.
 
- * Khắc phục: Tăng dung lượng Ram ảo (Virtual Memory) trên Windows hoặc đóng bớt các ứng dụng khác.
+  * Khắc phục: Tăng dung lượng Ram ảo (Virtual Memory) trên Windows hoặc đóng bớt các ứng dụng khác.
 
 * Lỗi ModuleNotFoundError:
 
- * Khắc phục: Chạy lại lệnh pip install ... để cài thư viện còn thiếu.
+    * Khắc phục: Chạy lại lệnh pip install ... để cài thư viện còn thiếu.
 
 ## 8. Kết quả thực nghiệm 📊
 * Độ chính xác (Accuracy): 100% trên tập dữ liệu kiểm thử (10 câu).
