@@ -1,0 +1,13 @@
+# Bỏ qua file model nặng
+*.safetensors
+*.bin
+pytorch_model.bin
+
+# Bỏ qua file ảo và cache
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Bỏ qua DB cục bộ (nếu không muốn public dữ liệu lịch sử)
+sentiments.db
